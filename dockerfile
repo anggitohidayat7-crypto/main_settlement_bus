@@ -37,7 +37,6 @@ ENV MSB_STORE=node-store \
     MSB_HOST=0.0.0.0 \
     MSB_PORT=5000
 
-VOLUME ["/msb/stores"]
 EXPOSE 5000
 
 ENTRYPOINT ["npm", "run"]
