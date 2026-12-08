@@ -22,7 +22,7 @@ COPY package*.json ./
 # postinstall checks HyperDHT/Bogon compatibility and applies the Hypercore stall fix.
 COPY scripts/check-hyperdht-bogon.cjs ./scripts/check-hyperdht-bogon.cjs
 COPY scripts/hypercore-stallfix ./scripts/hypercore-stallfix
-RUN npm ci --omit=dev
+RUN npm install --omit=dev
 COPY . .
 
 USER root
